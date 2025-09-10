@@ -1,0 +1,86 @@
+.container {
+    max-width: 720px;
+    margin: 90px auto;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+
+    h1 {
+        color: var(--white);
+    }
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    margin: 16px 0;
+    gap: 12px;
+
+    select {
+        height: 40px;
+        background-color: var(--dark-900);
+        color: var(--white);
+        font-size: 18px;
+        padding: 0 12px;
+        border-radius: 5px;
+    }
+
+    textarea {
+        height: 150px;
+        width: 100%;
+        resize: none;
+        padding: 12px;
+    }
+}
+
+.labelImage {
+    width: 100%;
+    height: 280px;
+    position: relative;
+    background-color: var(--dark-900);
+    border: 1px solid var(--gray-100);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: pointer;
+
+    span {
+        z-index: 99;
+        opacity: 0.3;
+        transition: all 0.3s;
+
+        &:hover {
+            transform: scale(1.5);
+            opacity: 1;
+        }
+    }
+
+    input {
+        display: none;
+    }
+}
+
+.preview {
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.input {
+    height: 40px;
+    background-color: var(--dark-900);
+    border: 1px solid var(--gray-100);
+    border-radius: 5px;
+    color: var(--white);
+    font-size: 18px;
+    padding: 0 12px;
+
+    &::placeholder {
+        color: var(--white);
+        opacity: 0.6;    
+    }
+}
+
+

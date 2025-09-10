@@ -1,0 +1,63 @@
+.container {
+    max-width: 720px;
+    margin: 90px auto;
+    padding: 0 16px;
+
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.containerHeader {
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    gap: 14px;
+
+    button {
+        background-color: transparent;
+        border: 0;
+
+        &:hover {
+            transform: scale(1.05);
+        }
+    }
+}
+
+.listOrders {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.orderItem {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+    background-color: var(--dark-900);
+    color: var(--white);
+    font-size: 20px;
+    border-radius: 5px;
+    border: 0;
+
+    &:hover {
+        filter: brightness(1.30);
+        transform: scale(1.02);
+    }
+}
+
+.tag {
+    width: 10;
+    height: 60;
+    background-color: var(--green-900);
+    border-radius: 6px 0 0 6px;
+    margin-right: 12px;
+}
+
+.listEmpty {
+    color: var(--gray-100);   
+    margin-top: 16px;
+    font-weight: 600;
+    font-size: 20px;
+}
+

@@ -1,0 +1,28 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 90px auto;
+
+    h1 {
+        color: var(--white);
+        margin-bottom: 12px;
+    }
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    max-width: 90%;
+    gap: 12px;
+
+    input {
+        height: 40px;
+        border-radius: 5px;
+        border: 0;
+        padding: 8px;
+        font-size: 18px;
+    }
+}
